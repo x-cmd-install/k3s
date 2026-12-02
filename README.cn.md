@@ -30,7 +30,7 @@ x install k3s
 
 评分最低的几项:
 
-- **Vulnerabilities** (0/10) — 15 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 16 existing vulnerabilities detected
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
@@ -42,28 +42,28 @@ x install k3s
 
 ## 发布
 
-- **最新版本**: `v1.35.11-rc1+k3s1` (2026-11-03)
-- **最近提交**: 2026-11-25
+- **最新版本**: `v1.35.11-rc2+k3s1` (2026-11-03)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 34,590 · **Fork**: 2,798 · **开放 issue**: 7,876 · **贡献者**: 328
+- **Star**: 34,608 · **Fork**: 2,797 · **开放 issue**: 7,878 · **贡献者**: 328
 
 ## 累计统计
 
-- **发布数**: 1062 · **已合并 PR**: 5140 · **开放 PR**: 29 · **已关闭 issue**: 7795 · **开放 issue**: 81 · **提交数**: 4418
+- **发布数**: 1065 · **已合并 PR**: 5144 · **开放 PR**: 35 · **已关闭 issue**: 7798 · **开放 issue**: 80 · **提交数**: 4419
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 7 | 58 | 15 | 13 | 20 | 26 |
-| last60d | 2026-10-02 | 15 | 171 | 22 | 65 | 37 | 80 |
-| 90d | 2026-09-02 | 33 | 246 | 22 | 131 | 41 | 114 |
-| last180d | 2026-06-04 | 66 | 455 | 24 | 264 | 44 | 251 |
-| 360d | 2025-12-06 | 100 | 888 | 26 | 614 | 49 | 522 |
-| last720d | 2024-12-11 | 100 | 1504 | 27 | 1557 | 57 | 980 |
+| 30d | 2026-11-02 | 10 | 61 | 21 | 15 | 19 | 27 |
+| last60d | 2026-10-03 | 18 | 175 | 28 | 68 | 36 | 81 |
+| 90d | 2026-09-03 | 34 | 246 | 28 | 131 | 40 | 115 |
+| last180d | 2026-06-05 | 69 | 459 | 30 | 266 | 43 | 252 |
+| 360d | 2025-12-07 | 100 | 892 | 32 | 617 | 48 | 523 |
+| last720d | 2024-12-12 | 100 | 1508 | 33 | 1559 | 56 | 980 |
 
 ## Release 资产
 
@@ -104,4 +104,4 @@ k3s 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T14:13:37Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T20:03:28Z._

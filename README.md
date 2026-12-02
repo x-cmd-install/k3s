@@ -30,7 +30,7 @@ Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
-- **Vulnerabilities** (0/10) — 15 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 16 existing vulnerabilities detected
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.35.11-rc1+k3s1` (2026-11-03)
-- **Last commit**: 2026-11-25
+- **Latest**: `v1.35.11-rc2+k3s1` (2026-11-03)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 34,590 · **Forks**: 2,798 · **Open issues**: 7,876 · **Contributors**: 328
+- **Stars**: 34,608 · **Forks**: 2,797 · **Open issues**: 7,878 · **Contributors**: 328
 
 ## Totals (cumulative)
 
-- **Releases**: 1062 · **Merged PRs**: 5140 · **Open PRs**: 29 · **Closed issues**: 7795 · **Open issues**: 81 · **Commits**: 4418
+- **Releases**: 1065 · **Merged PRs**: 5144 · **Open PRs**: 35 · **Closed issues**: 7798 · **Open issues**: 80 · **Commits**: 4419
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 7 | 58 | 15 | 13 | 20 | 26 |
-| last60d | 2026-10-02 | 15 | 171 | 22 | 65 | 37 | 80 |
-| 90d | 2026-09-02 | 33 | 246 | 22 | 131 | 41 | 114 |
-| last180d | 2026-06-04 | 66 | 455 | 24 | 264 | 44 | 251 |
-| 360d | 2025-12-06 | 100 | 888 | 26 | 614 | 49 | 522 |
-| last720d | 2024-12-11 | 100 | 1504 | 27 | 1557 | 57 | 980 |
+| 30d | 2026-11-02 | 10 | 61 | 21 | 15 | 19 | 27 |
+| last60d | 2026-10-03 | 18 | 175 | 28 | 68 | 36 | 81 |
+| 90d | 2026-09-03 | 34 | 246 | 28 | 131 | 40 | 115 |
+| last180d | 2026-06-05 | 69 | 459 | 30 | 266 | 43 | 252 |
+| 360d | 2025-12-07 | 100 | 892 | 32 | 617 | 48 | 523 |
+| last720d | 2024-12-12 | 100 | 1508 | 33 | 1559 | 56 | 980 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T14:13:36Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T20:03:28Z._
