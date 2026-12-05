@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.35.11+k3s1` (2026-12-02)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 34,642 · **Forks**: 2,800 · **Open issues**: 7,879 · **Contributors**: 328
+- **Stars**: 34,650 · **Forks**: 2,801 · **Open issues**: 7,881 · **Contributors**: 329
 
 ## Totals (cumulative)
 
-- **Releases**: 1068 · **Merged PRs**: 5145 · **Open PRs**: 36 · **Closed issues**: 7798 · **Open issues**: 81 · **Commits**: 4420
+- **Releases**: 1068 · **Merged PRs**: 5146 · **Open PRs**: 35 · **Closed issues**: 7798 · **Open issues**: 83 · **Commits**: 4421
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 9 | 56 | 22 | 15 | 19 | 28 |
-| last60d | 2026-10-05 | 21 | 176 | 29 | 67 | 36 | 82 |
-| 90d | 2026-09-05 | 36 | 245 | 29 | 126 | 41 | 116 |
-| last180d | 2026-06-07 | 72 | 458 | 31 | 265 | 44 | 253 |
-| 360d | 2025-12-09 | 100 | 887 | 33 | 616 | 49 | 524 |
-| last720d | 2024-12-14 | 100 | 1509 | 34 | 1559 | 57 | 980 |
+| 30d | 2026-11-05 | 9 | 56 | 21 | 15 | 21 | 29 |
+| last60d | 2026-10-06 | 21 | 170 | 28 | 67 | 38 | 83 |
+| 90d | 2026-09-06 | 36 | 246 | 28 | 126 | 43 | 117 |
+| last180d | 2026-06-08 | 72 | 453 | 30 | 261 | 46 | 254 |
+| 360d | 2025-12-10 | 100 | 884 | 32 | 615 | 51 | 525 |
+| last720d | 2024-12-15 | 100 | 1510 | 33 | 1559 | 59 | 981 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T12:56:20Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T05:58:30Z._
