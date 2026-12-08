@@ -14,11 +14,11 @@ x install k3s
 
 ## Code insight
 
-Total: **66,180** lines of code across **510** files in the top 5 languages.
+Total: **66,496** lines of code across **511** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 51,533 | 3,787 | 6,369 | 344 |
+| Go | 51,849 | 3,828 | 6,426 | 345 |
 | Yaml | 9,876 | 126 | 113 | 111 |
 | Sh | 3,067 | 475 | 533 | 28 |
 | Bash | 718 | 47 | 138 | 17 |
@@ -30,9 +30,9 @@ Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
-- **Vulnerabilities** (0/10) — 22 existing vulnerabilities detected
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+- **Vulnerabilities** (0/10) — 22 existing vulnerabilities detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.35.11+k3s1` (2026-12-02)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-08
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 34,684 · **Forks**: 2,805 · **Open issues**: 7,882 · **Contributors**: 329
+- **Stars**: 34,720 · **Forks**: 2,807 · **Open issues**: 7,892 · **Contributors**: 332
 
 ## Totals (cumulative)
 
-- **Releases**: 1068 · **Merged PRs**: 5146 · **Open PRs**: 36 · **Closed issues**: 7798 · **Open issues**: 84 · **Commits**: 4421
+- **Releases**: 1068 · **Merged PRs**: 5151 · **Open PRs**: 34 · **Closed issues**: 7812 · **Open issues**: 80 · **Commits**: 4426
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 9 | 45 | 21 | 15 | 22 | 21 |
-| last60d | 2026-10-08 | 21 | 155 | 29 | 53 | 39 | 75 |
-| 90d | 2026-09-08 | 36 | 243 | 29 | 124 | 43 | 109 |
-| last180d | 2026-06-10 | 72 | 438 | 31 | 261 | 47 | 236 |
-| 360d | 2025-12-12 | 100 | 865 | 33 | 603 | 52 | 477 |
-| last720d | 2024-12-17 | 100 | 1508 | 34 | 1557 | 60 | 980 |
+| 30d | 2026-11-08 | 9 | 50 | 19 | 27 | 20 | 26 |
+| last60d | 2026-10-09 | 21 | 160 | 27 | 66 | 35 | 80 |
+| 90d | 2026-09-09 | 36 | 240 | 27 | 134 | 39 | 114 |
+| last180d | 2026-06-11 | 72 | 442 | 29 | 274 | 43 | 241 |
+| 360d | 2025-12-13 | 100 | 869 | 31 | 616 | 48 | 482 |
+| last720d | 2024-12-18 | 100 | 1512 | 32 | 1569 | 56 | 985 |
 
 ## Release assets
 
@@ -86,6 +86,15 @@ Lowest-scoring checks:
 | [sha256sum-arm.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/sha256sum-arm.txt) | 359 B | `other` |
 | [sha256sum-arm64.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/sha256sum-arm64.txt) | 365 B | `other` |
 
+## Distribution status
+
+Reported by **82** distros on [repology.org](https://repology.org/project/k3s). **1** are ✅ on the latest upstream release, **40** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.36.6+k3s1` | 🪦 legacy |
+| Alpine edge | `1.36.2.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `k3s` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +104,4 @@ Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T06:09:12Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T09:47:45Z._
