@@ -1,132 +1,164 @@
-- repo: alpine_3_18
-  subrepo: community
+- repo: slackbuilds
+  srcname: system/k3s
+  visiblename: system/k3s
+  version: 1.32.0.1
+  origversion: null
+  status: outdated
+  maintainers:
+    - pouria.rz@outlook.com
+  categories:
+    - system
+- repo: nix_stable_24_05
   srcname: k3s
-  binname: k3s
   visiblename: k3s
-  version: 1.27.5.1
-  origversion: 1.27.5.1-r2
-  status: outdated
-  summary: Lightweight Kubernetes. 5 less than k8s
+  version: 1.30.4+k3s1
+  origversion: null
+  status: legacy
+  summary: A lightweight Kubernetes distribution
   maintainers:
-    - oleg.titov@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: k3s
-  binname: k3s-doc
-  visiblename: k3s-doc
-  version: 1.27.5.1
-  origversion: 1.27.5.1-r2
-  status: outdated
-  summary: Lightweight Kubernetes. 5 less than k8s (documentation)
-  maintainers:
-    - oleg.titov@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: k3s
-  binname: k3s-openrc
-  visiblename: k3s-openrc
-  version: 1.27.5.1
-  origversion: 1.27.5.1-r2
-  status: outdated
-  summary: Lightweight Kubernetes. 5 less than k8s (OpenRC init scripts)
-  maintainers:
-    - oleg.titov@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: k3s
-  binname: k3s
-  visiblename: k3s
-  version: 1.28.8.1
-  origversion: 1.28.8.1-r4
-  status: outdated
-  summary: Lightweight Kubernetes. 5 less than k8s
-  maintainers:
-    - oleg.titov@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: k3s
-  binname: k3s-doc
-  visiblename: k3s-doc
-  version: 1.28.8.1
-  origversion: 1.28.8.1-r4
-  status: outdated
-  summary: Lightweight Kubernetes. 5 less than k8s (documentation)
-  maintainers:
-    - oleg.titov@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: k3s
-  binname: k3s-openrc
-  visiblename: k3s-openrc
-  version: 1.28.8.1
-  origversion: 1.28.8.1-r4
-  status: outdated
-  summary: Lightweight Kubernetes. 5 less than k8s (OpenRC init scripts)
-  maintainers:
-    - oleg.titov@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: k3s
-  binname: k3s
-  visiblename: k3s
-  version: 1.29.4.1
-  origversion: 1.29.4.1-r3
-  status: outdated
-  summary: Lightweight Kubernetes. 5 less than k8s
-  maintainers:
-    - oleg.titov@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: k3s
-  binname: k3s-doc
-  visiblename: k3s-doc
-  version: 1.29.4.1
-  origversion: 1.29.4.1-r3
-  status: outdated
-  summary: Lightweight Kubernetes. 5 less than k8s (documentation)
-  maintainers:
-    - oleg.titov@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: k3s
-  binname: k3s-openrc
-  visiblename: k3s-openrc
-  version: 1.29.4.1
-  origversion: 1.29.4.1-r3
-  status: outdated
-  summary: Lightweight Kubernetes. 5 less than k8s (OpenRC init scripts)
-  maintainers:
-    - oleg.titov@gmail.com
+    - euank-nixpkg@euank.com
+    - joerg@thalheim.io
+    - winston@milli.ng
+    - yajo.sk8@gmail.com
   licenses:
     - Apache-2.0
 - repo: aur
-  srcname: k3s-1.24-bin
-  binname: k3s-1.24-bin
-  visiblename: k3s-1.24-bin
-  version: 1.24.17
-  origversion: 1.24.17+k3s1-1
+  srcname: k3s-1.25-bin
+  binname: k3s-1.25-bin
+  visiblename: k3s-1.25-bin
+  version: 1.25.16
+  origversion: 1.25.16+k3s3-1
   status: legacy
   summary: Lightweight Kubernetes
   maintainers:
     - amiga23@aur
   licenses:
     - Apache
+- repo: nix_stable_25_11
+  srcname: k3s_1_31
+  visiblename: k3s
+  version: 1.31.14+k3s1
+  origversion: null
+  status: legacy
+  maintainers:
+    - fallback-mnt-nix@repology
+- repo: alpine_3_18
+  subrepo: community
+  srcname: k3s
+  binname: k3s
+  visiblename: k3s
+  version: 1.27.5.1
+  origversion: 1.27.5.1-r2
+  status: outdated
+  summary: Lightweight Kubernetes. 5 less than k8s
+  maintainers:
+    - oleg.titov@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: k3s
+  binname: k3s-doc
+  visiblename: k3s-doc
+  version: 1.27.5.1
+  origversion: 1.27.5.1-r2
+  status: outdated
+  summary: Lightweight Kubernetes. 5 less than k8s (documentation)
+  maintainers:
+    - oleg.titov@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: k3s
+  binname: k3s-openrc
+  visiblename: k3s-openrc
+  version: 1.27.5.1
+  origversion: 1.27.5.1-r2
+  status: outdated
+  summary: Lightweight Kubernetes. 5 less than k8s (OpenRC init scripts)
+  maintainers:
+    - oleg.titov@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: k3s
+  binname: k3s
+  visiblename: k3s
+  version: 1.28.8.1
+  origversion: 1.28.8.1-r4
+  status: outdated
+  summary: Lightweight Kubernetes. 5 less than k8s
+  maintainers:
+    - oleg.titov@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: k3s
+  binname: k3s-doc
+  visiblename: k3s-doc
+  version: 1.28.8.1
+  origversion: 1.28.8.1-r4
+  status: outdated
+  summary: Lightweight Kubernetes. 5 less than k8s (documentation)
+  maintainers:
+    - oleg.titov@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: k3s
+  binname: k3s-openrc
+  visiblename: k3s-openrc
+  version: 1.28.8.1
+  origversion: 1.28.8.1-r4
+  status: outdated
+  summary: Lightweight Kubernetes. 5 less than k8s (OpenRC init scripts)
+  maintainers:
+    - oleg.titov@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: k3s
+  binname: k3s
+  visiblename: k3s
+  version: 1.29.4.1
+  origversion: 1.29.4.1-r3
+  status: outdated
+  summary: Lightweight Kubernetes. 5 less than k8s
+  maintainers:
+    - oleg.titov@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: k3s
+  binname: k3s-doc
+  visiblename: k3s-doc
+  version: 1.29.4.1
+  origversion: 1.29.4.1-r3
+  status: outdated
+  summary: Lightweight Kubernetes. 5 less than k8s (documentation)
+  maintainers:
+    - oleg.titov@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: k3s
+  binname: k3s-openrc
+  visiblename: k3s-openrc
+  version: 1.29.4.1
+  origversion: 1.29.4.1-r3
+  status: outdated
+  summary: Lightweight Kubernetes. 5 less than k8s (OpenRC init scripts)
+  maintainers:
+    - oleg.titov@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_21
   subrepo: community
   srcname: k3s
@@ -140,6 +172,18 @@
     - oleg.titov@gmail.com
   licenses:
     - Apache-2.0
+- repo: aur
+  srcname: k3s-1.20-bin
+  binname: k3s-1.20-bin
+  visiblename: k3s-1.20-bin
+  version: 1.20.15
+  origversion: 1.20.15+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
 - repo: alpine_3_21
   subrepo: community
   srcname: k3s
@@ -303,6 +347,58 @@
   visiblename: k3s-systemd
   version: 1.36.1.1
   origversion: 1.36.1.1-r2
+  status: outdated
+  summary: Lightweight Kubernetes. 5 less than k8s (systemd files)
+  maintainers:
+    - oleg.titov@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: k3s
+  binname: k3s
+  visiblename: k3s
+  version: 1.36.2.1
+  origversion: 1.36.2.1-r2
+  status: outdated
+  summary: Lightweight Kubernetes. 5 less than k8s
+  maintainers:
+    - oleg.titov@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: k3s
+  binname: k3s-doc
+  visiblename: k3s-doc
+  version: 1.36.2.1
+  origversion: 1.36.2.1-r2
+  status: outdated
+  summary: Lightweight Kubernetes. 5 less than k8s (documentation)
+  maintainers:
+    - oleg.titov@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: k3s
+  binname: k3s-openrc
+  visiblename: k3s-openrc
+  version: 1.36.2.1
+  origversion: 1.36.2.1-r2
+  status: outdated
+  summary: Lightweight Kubernetes. 5 less than k8s (OpenRC init scripts)
+  maintainers:
+    - oleg.titov@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: k3s
+  binname: k3s-systemd
+  visiblename: k3s-systemd
+  version: 1.36.2.1
+  origversion: 1.36.2.1-r2
   status: outdated
   summary: Lightweight Kubernetes. 5 less than k8s (systemd files)
   maintainers:
@@ -386,18 +482,6 @@
   licenses:
     - Apache
 - repo: aur
-  srcname: k3s-1.20-bin
-  binname: k3s-1.20-bin
-  visiblename: k3s-1.20-bin
-  version: 1.20.15
-  origversion: 1.20.15+k3s1-1
-  status: legacy
-  summary: Lightweight Kubernetes
-  maintainers:
-    - amiga23@aur
-  licenses:
-    - Apache
-- repo: aur
   srcname: k3s-1.21-bin
   binname: k3s-1.21-bin
   visiblename: k3s-1.21-bin
@@ -434,11 +518,11 @@
   licenses:
     - Apache
 - repo: aur
-  srcname: k3s-1.25-bin
-  binname: k3s-1.25-bin
-  visiblename: k3s-1.25-bin
-  version: 1.25.16
-  origversion: 1.25.16+k3s3-1
+  srcname: k3s-1.24-bin
+  binname: k3s-1.24-bin
+  visiblename: k3s-1.24-bin
+  version: 1.24.17
+  origversion: 1.24.17+k3s1-1
   status: legacy
   summary: Lightweight Kubernetes
   maintainers:
@@ -575,20 +659,6 @@
   summary: Lightweight Kubernetes
   maintainers:
     - intelfx@aur
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_05
-  srcname: k3s
-  visiblename: k3s
-  version: 1.30.4+k3s1
-  origversion: null
-  status: legacy
-  summary: A lightweight Kubernetes distribution
-  maintainers:
-    - euank-nixpkg@euank.com
-    - joerg@thalheim.io
-    - winston@milli.ng
-    - yajo.sk8@gmail.com
   licenses:
     - Apache-2.0
 - repo: nix_stable_24_05
@@ -769,14 +839,6 @@
     - robert.rose@mailbox.org
   licenses:
     - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: k3s_1_31
-  visiblename: k3s
-  version: 1.31.14+k3s1
-  origversion: null
-  status: legacy
-  maintainers:
-    - fallback-mnt-nix@repology
 - repo: nix_stable_25_11
   srcname: k3s_1_32
   visiblename: k3s
@@ -1073,13 +1135,3 @@
     - robert.rose@mailbox.org
   licenses:
     - Apache-2.0
-- repo: slackbuilds
-  srcname: system/k3s
-  visiblename: system/k3s
-  version: 1.32.0.1
-  origversion: null
-  status: outdated
-  maintainers:
-    - pouria.rz@outlook.com
-  categories:
-    - system
