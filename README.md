@@ -30,9 +30,9 @@ Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
+- **Vulnerabilities** (0/10) — 22 existing vulnerabilities detected
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
-- **Vulnerabilities** (0/10) — 22 existing vulnerabilities detected
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,720 · **Forks**: 2,807 · **Open issues**: 7,892 · **Contributors**: 332
+- **Stars**: 34,732 · **Forks**: 2,808 · **Open issues**: 7,898 · **Contributors**: 332
 
 ## Totals (cumulative)
 
-- **Releases**: 1068 · **Merged PRs**: 5151 · **Open PRs**: 34 · **Closed issues**: 7812 · **Open issues**: 80 · **Commits**: 4426
+- **Releases**: 1068 · **Merged PRs**: 5161 · **Open PRs**: 29 · **Closed issues**: 7819 · **Open issues**: 79 · **Commits**: 4430
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 9 | 50 | 19 | 27 | 20 | 26 |
-| last60d | 2026-10-09 | 21 | 160 | 27 | 66 | 35 | 80 |
-| 90d | 2026-09-09 | 36 | 240 | 27 | 134 | 39 | 114 |
-| last180d | 2026-06-11 | 72 | 442 | 29 | 274 | 43 | 241 |
-| 360d | 2025-12-13 | 100 | 869 | 31 | 616 | 48 | 482 |
-| last720d | 2024-12-18 | 100 | 1512 | 32 | 1569 | 56 | 985 |
+| 30d | 2026-11-09 | 9 | 60 | 14 | 33 | 20 | 30 |
+| last60d | 2026-10-10 | 21 | 165 | 22 | 73 | 33 | 84 |
+| 90d | 2026-09-10 | 35 | 245 | 22 | 140 | 36 | 118 |
+| last180d | 2026-06-12 | 72 | 445 | 24 | 279 | 42 | 245 |
+| 360d | 2025-12-14 | 100 | 878 | 26 | 623 | 47 | 486 |
+| last720d | 2024-12-19 | 100 | 1519 | 27 | 1574 | 55 | 988 |
 
 ## Release assets
 
@@ -86,15 +86,6 @@ Lowest-scoring checks:
 | [sha256sum-arm.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/sha256sum-arm.txt) | 359 B | `other` |
 | [sha256sum-arm64.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/sha256sum-arm64.txt) | 365 B | `other` |
 
-## Distribution status
-
-Reported by **82** distros on [repology.org](https://repology.org/project/k3s). **1** are ✅ on the latest upstream release, **40** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.36.6+k3s1` | 🪦 legacy |
-| Alpine edge | `1.36.2.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `k3s` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +95,4 @@ Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T09:47:45Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T09:38:53Z._
