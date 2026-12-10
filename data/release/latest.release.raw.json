@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 81653922,
       "digest": "sha256:08ff1663d3e1aa392785c3d8928a33b296ccb6753037e00b490ce35a9810ec3c",
-      "download_count": 45429,
+      "download_count": 58024,
       "created_at": "2026-12-02T20:32:01Z",
       "updated_at": "2026-12-02T20:32:05Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/k3s"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 185908224,
       "digest": "sha256:56143f8b1ebb336c65e5a4765e4dc292ab075687dcde7922fc6290431cd9b315",
-      "download_count": 253,
+      "download_count": 282,
       "created_at": "2026-12-02T20:32:01Z",
       "updated_at": "2026-12-02T20:32:11Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/k3s-airgap-images-amd64.tar"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 184760402,
       "digest": "sha256:d50d75ee2b4ac844a1cd7d303c64c98d238bc0a970d348ff39f37c9744b67f8e",
-      "download_count": 317,
+      "download_count": 391,
       "created_at": "2026-12-02T20:32:01Z",
       "updated_at": "2026-12-02T20:32:13Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/k3s-airgap-images-amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 182284734,
       "digest": "sha256:0dc2fb9892e27f19c72ef640310afa20ee418b653a0049b44dce21bafbd8a308",
-      "download_count": 4340,
+      "download_count": 5636,
       "created_at": "2026-12-02T20:32:01Z",
       "updated_at": "2026-12-02T20:32:12Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/k3s-airgap-images-amd64.tar.zst"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 176850432,
       "digest": "sha256:fe04d1120f0af024e961e3759645e8536f8a330bf369ea6181319ec4b1cfd452",
-      "download_count": 46,
+      "download_count": 51,
       "created_at": "2026-12-02T20:32:01Z",
       "updated_at": "2026-12-02T20:32:11Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/k3s-airgap-images-arm.tar"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 175920016,
       "digest": "sha256:38344944a22c1752b1476aadfb130cfe96267aa989621248f3de17ae9da215cb",
-      "download_count": 49,
+      "download_count": 55,
       "created_at": "2026-12-02T20:32:06Z",
       "updated_at": "2026-12-02T20:32:15Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/k3s-airgap-images-arm.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 173540950,
       "digest": "sha256:83c533caac78027de496558d339121de007db6a7436459a7939908cbce4d9b9a",
-      "download_count": 49,
+      "download_count": 54,
       "created_at": "2026-12-02T20:32:11Z",
       "updated_at": "2026-12-02T20:32:19Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/k3s-airgap-images-arm.tar.zst"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 167736832,
       "digest": "sha256:9013d49548ff39dc01f94949406b4685f8d74411c92c12b6362e0f7084d28e86",
-      "download_count": 148,
+      "download_count": 164,
       "created_at": "2026-12-02T20:32:12Z",
       "updated_at": "2026-12-02T20:32:19Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/k3s-airgap-images-arm64.tar"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 166517777,
       "digest": "sha256:313acd756d55832d5e161e6df812eb9c459f56477ebeda64f3549ae2640e860c",
-      "download_count": 105,
+      "download_count": 129,
       "created_at": "2026-12-02T20:32:13Z",
       "updated_at": "2026-12-02T20:32:22Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/k3s-airgap-images-arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 166855553,
       "digest": "sha256:d1f97e2557ce29a9a0260482549068d1e07e5bb9c3061bca8e72b38174087f84",
-      "download_count": 1945,
+      "download_count": 2486,
       "created_at": "2026-12-02T20:32:14Z",
       "updated_at": "2026-12-02T20:32:20Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/k3s-airgap-images-arm64.tar.zst"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 73859234,
       "digest": "sha256:7bbdc4f00188922273a26ab6309a9faa5ae197bd9665a2c30f9449a51693af84",
-      "download_count": 7384,
+      "download_count": 9276,
       "created_at": "2026-12-02T20:32:15Z",
       "updated_at": "2026-12-02T20:32:20Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/k3s-arm64"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 74907810,
       "digest": "sha256:ee9e2f3d8f9dbb854e69454043c83074978e976926eb8228122686911e9f22e5",
-      "download_count": 74,
+      "download_count": 83,
       "created_at": "2026-12-02T20:32:19Z",
       "updated_at": "2026-12-02T20:32:23Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/k3s-armhf"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 378,
       "digest": "sha256:106263b6696161a5bbc53bf2bca6d3e8c211a8af3aa185544ca643111d6cd85f",
-      "download_count": 2029,
+      "download_count": 2819,
       "created_at": "2026-12-02T20:32:19Z",
       "updated_at": "2026-12-02T20:32:20Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/k3s-images.txt"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 359,
       "digest": "sha256:e23187d336e50c31b7fd42d7b0fecae57c5e2db4ec308fb7b850ccd8d79c78c7",
-      "download_count": 43726,
+      "download_count": 55968,
       "created_at": "2026-12-02T20:32:20Z",
       "updated_at": "2026-12-02T20:32:20Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/sha256sum-amd64.txt"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 359,
       "digest": "sha256:f2cce3a30c707f94a11ab46524b04437d06f91313f66616cb5174ce349fb8fa2",
-      "download_count": 84,
+      "download_count": 95,
       "created_at": "2026-12-02T20:32:20Z",
       "updated_at": "2026-12-02T20:32:20Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/sha256sum-arm.txt"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 365,
       "digest": "sha256:a8fcee533a4bb023e9383432f57a987a2d4ef20820f7a3b247397d3683177312",
-      "download_count": 14863,
+      "download_count": 18141,
       "created_at": "2026-12-02T20:32:21Z",
       "updated_at": "2026-12-02T20:32:21Z",
       "browser_download_url": "https://github.com/k3s-io/k3s/releases/download/v1.37.3%2Bk3s1/sha256sum-arm64.txt"
