@@ -14,12 +14,12 @@ x install k3s
 
 ## Code insight
 
-Total: **66,572** lines of code across **511** files in the top 5 languages.
+Total: **66,625** lines of code across **511** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 51,849 | 3,828 | 6,426 | 345 |
-| Yaml | 9,952 | 126 | 121 | 111 |
+| Go | 51,861 | 3,828 | 6,426 | 345 |
+| Yaml | 9,993 | 126 | 121 | 111 |
 | Sh | 3,067 | 475 | 533 | 28 |
 | Bash | 718 | 47 | 138 | 17 |
 | Hcl | 455 | 4 | 89 | 10 |
@@ -30,9 +30,9 @@ Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
-- **Vulnerabilities** (0/10) — 16 existing vulnerabilities detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Vulnerabilities** (0/10) — 18 existing vulnerabilities detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
 
@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.37.4-rc1+k3s1` (2026-12-02)
+- **Latest**: `v1.35.12-rc3+k3s1` (2026-12-02)
 - **Last commit**: 2026-12-10
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 34,743 · **Forks**: 2,806 · **Open issues**: 7,899 · **Contributors**: 333
+- **Stars**: 34,753 · **Forks**: 2,806 · **Open issues**: 7,904 · **Contributors**: 333
 
 ## Totals (cumulative)
 
-- **Releases**: 1071 · **Merged PRs**: 5179 · **Open PRs**: 30 · **Closed issues**: 7824 · **Open issues**: 75 · **Commits**: 4439
+- **Releases**: 1077 · **Merged PRs**: 5183 · **Open PRs**: 30 · **Closed issues**: 7826 · **Open issues**: 78 · **Commits**: 4441
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 12 | 77 | 15 | 37 | 17 | 39 |
-| last60d | 2026-10-11 | 24 | 183 | 23 | 77 | 29 | 93 |
-| 90d | 2026-09-11 | 38 | 262 | 23 | 145 | 32 | 127 |
-| last180d | 2026-06-13 | 75 | 463 | 25 | 283 | 38 | 254 |
-| 360d | 2025-12-15 | 100 | 886 | 27 | 621 | 43 | 495 |
-| last720d | 2024-12-20 | 100 | 1537 | 28 | 1575 | 51 | 996 |
+| 30d | 2026-11-11 | 18 | 80 | 13 | 38 | 20 | 41 |
+| last60d | 2026-10-12 | 30 | 187 | 23 | 79 | 32 | 95 |
+| 90d | 2026-09-12 | 43 | 265 | 23 | 147 | 35 | 129 |
+| last180d | 2026-06-14 | 81 | 467 | 25 | 284 | 41 | 256 |
+| 360d | 2025-12-16 | 100 | 890 | 27 | 623 | 46 | 497 |
+| last720d | 2024-12-21 | 100 | 1541 | 28 | 1576 | 54 | 992 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T12:56:30Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T13:38:56Z._
