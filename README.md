@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,753 · **Forks**: 2,806 · **Open issues**: 7,904 · **Contributors**: 333
+- **Stars**: 34,740 · **Forks**: 2,807 · **Open issues**: 7,904 · **Contributors**: 333
 
 ## Totals (cumulative)
 
-- **Releases**: 1077 · **Merged PRs**: 5183 · **Open PRs**: 30 · **Closed issues**: 7826 · **Open issues**: 78 · **Commits**: 4441
+- **Releases**: 1077 · **Merged PRs**: 5183 · **Open PRs**: 35 · **Closed issues**: 7827 · **Open issues**: 77 · **Commits**: 4441
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 18 | 80 | 13 | 38 | 20 | 41 |
-| last60d | 2026-10-12 | 30 | 187 | 23 | 79 | 32 | 95 |
-| 90d | 2026-09-12 | 43 | 265 | 23 | 147 | 35 | 129 |
-| last180d | 2026-06-14 | 81 | 467 | 25 | 284 | 41 | 256 |
-| 360d | 2025-12-16 | 100 | 890 | 27 | 623 | 46 | 497 |
-| last720d | 2024-12-21 | 100 | 1541 | 28 | 1576 | 54 | 992 |
+| 30d | 2026-11-12 | 18 | 80 | 19 | 36 | 20 | 41 |
+| last60d | 2026-10-13 | 30 | 182 | 28 | 77 | 26 | 95 |
+| 90d | 2026-09-13 | 43 | 265 | 28 | 147 | 34 | 129 |
+| last180d | 2026-06-15 | 81 | 461 | 30 | 285 | 40 | 256 |
+| 360d | 2025-12-17 | 100 | 888 | 32 | 623 | 45 | 497 |
+| last720d | 2024-12-22 | 100 | 1541 | 33 | 1576 | 53 | 992 |
 
 ## Release assets
 
@@ -86,15 +86,6 @@ Lowest-scoring checks:
 | [sha256sum-arm.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/sha256sum-arm.txt) | 359 B | `other` |
 | [sha256sum-arm64.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/sha256sum-arm64.txt) | 365 B | `other` |
 
-## Distribution status
-
-Reported by **81** distros on [repology.org](https://repology.org/project/k3s). **1** are ✅ on the latest upstream release, **40** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.36.7+k3s1` | 🪦 legacy |
-| Alpine edge | `1.36.2.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `k3s` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +95,4 @@ Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T13:38:56Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T13:39:48Z._
