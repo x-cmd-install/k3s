@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,752 · **Forks**: 2,808 · **Open issues**: 7,904 · **Contributors**: 333
+- **Stars**: 34,777 · **Forks**: 2,810 · **Open issues**: 7,904 · **Contributors**: 333
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 18 | 76 | 17 | 32 | 19 | 33 |
-| last60d | 2026-10-14 | 30 | 174 | 28 | 76 | 26 | 73 |
-| 90d | 2026-09-14 | 43 | 263 | 28 | 146 | 34 | 123 |
-| last180d | 2026-06-16 | 81 | 456 | 30 | 285 | 40 | 245 |
-| 360d | 2025-12-18 | 100 | 886 | 32 | 623 | 45 | 485 |
-| last720d | 2024-12-23 | 100 | 1541 | 33 | 1576 | 53 | 992 |
+| 30d | 2026-11-14 | 18 | 76 | 17 | 32 | 18 | 33 |
+| last60d | 2026-10-15 | 30 | 161 | 28 | 75 | 26 | 73 |
+| 90d | 2026-09-15 | 42 | 259 | 28 | 145 | 34 | 123 |
+| last180d | 2026-06-17 | 77 | 455 | 30 | 284 | 40 | 245 |
+| 360d | 2025-12-19 | 100 | 883 | 32 | 622 | 45 | 485 |
+| last720d | 2024-12-24 | 100 | 1540 | 33 | 1574 | 53 | 992 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T11:39:51Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T12:25:10Z._
