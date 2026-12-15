@@ -30,8 +30,8 @@ Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Vulnerabilities** (0/10) — 18 existing vulnerabilities detected
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.35.12-rc3+k3s1` (2026-12-02)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-15
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 34,777 · **Forks**: 2,810 · **Open issues**: 7,904 · **Contributors**: 333
+- **Stars**: 34,719 · **Forks**: 2,815 · **Open issues**: 7,905 · **Contributors**: 334
 
 ## Totals (cumulative)
 
-- **Releases**: 1077 · **Merged PRs**: 5183 · **Open PRs**: 35 · **Closed issues**: 7827 · **Open issues**: 77 · **Commits**: 4441
+- **Releases**: 1077 · **Merged PRs**: 5184 · **Open PRs**: 35 · **Closed issues**: 7827 · **Open issues**: 78 · **Commits**: 4442
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 18 | 76 | 17 | 32 | 18 | 33 |
-| last60d | 2026-10-15 | 30 | 161 | 28 | 75 | 26 | 73 |
-| 90d | 2026-09-15 | 42 | 259 | 28 | 145 | 34 | 123 |
-| last180d | 2026-06-17 | 77 | 455 | 30 | 284 | 40 | 245 |
-| 360d | 2025-12-19 | 100 | 883 | 32 | 622 | 45 | 485 |
-| last720d | 2024-12-24 | 100 | 1540 | 33 | 1574 | 53 | 992 |
+| 30d | 2026-11-15 | 18 | 76 | 16 | 32 | 19 | 0 |
+| last60d | 2026-10-16 | 30 | 150 | 28 | 75 | 27 | 0 |
+| 90d | 2026-09-16 | 42 | 259 | 28 | 145 | 35 | 0 |
+| last180d | 2026-06-18 | 77 | 454 | 30 | 283 | 41 | 0 |
+| 360d | 2025-12-20 | 100 | 884 | 32 | 622 | 46 | 0 |
+| last720d | 2024-12-25 | 100 | 1541 | 33 | 1573 | 54 | 993 |
 
 ## Release assets
 
@@ -86,6 +86,15 @@ Lowest-scoring checks:
 | [sha256sum-arm.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/sha256sum-arm.txt) | 359 B | `other` |
 | [sha256sum-arm64.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/sha256sum-arm64.txt) | 365 B | `other` |
 
+## Distribution status
+
+Reported by **81** distros on [repology.org](https://repology.org/project/k3s). **1** are ✅ on the latest upstream release, **40** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.36.7+k3s1` | 🪦 legacy |
+| Alpine edge | `1.36.2.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `k3s` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +104,4 @@ Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T12:25:10Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T18:20:19Z._
