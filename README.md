@@ -14,19 +14,19 @@ x install k3s
 
 ## Code insight
 
-Total: **66,625** lines of code across **511** files in the top 5 languages.
+Total: **66,697** lines of code across **511** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 51,861 | 3,828 | 6,426 | 345 |
+| Go | 51,876 | 3,820 | 6,426 | 345 |
 | Yaml | 9,993 | 126 | 121 | 111 |
-| Sh | 3,067 | 475 | 533 | 28 |
+| Sh | 3,069 | 474 | 533 | 28 |
 | Bash | 718 | 47 | 138 | 17 |
 | Hcl | 455 | 4 | 89 | 10 |
 
 ## OpenSSF Scorecard
 
-Overall score: **7.9 / 10**
+Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.35.12-rc3+k3s1` (2026-12-02)
+- **Latest**: `v1.35.12+k3s1` (2026-12-02)
 - **Last commit**: 2026-12-16
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 34,729 · **Forks**: 2,815 · **Open issues**: 7,908 · **Contributors**: 336
+- **Stars**: 34,735 · **Forks**: 2,816 · **Open issues**: 7,909 · **Contributors**: 336
 
 ## Totals (cumulative)
 
-- **Releases**: 1077 · **Merged PRs**: 5186 · **Open PRs**: 34 · **Closed issues**: 7835 · **Open issues**: 73 · **Commits**: 4444
+- **Releases**: 1080 · **Merged PRs**: 5189 · **Open PRs**: 34 · **Closed issues**: 7836 · **Open issues**: 73 · **Commits**: 4450
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 18 | 77 | 15 | 39 | 15 | 36 |
-| last60d | 2026-10-17 | 30 | 151 | 27 | 81 | 23 | 76 |
-| 90d | 2026-09-17 | 42 | 261 | 27 | 152 | 31 | 126 |
-| last180d | 2026-06-19 | 77 | 452 | 29 | 283 | 36 | 248 |
-| 360d | 2025-12-21 | 100 | 886 | 31 | 630 | 41 | 488 |
-| last720d | 2024-12-26 | 100 | 1542 | 32 | 1578 | 49 | 995 |
+| 30d | 2026-11-17 | 21 | 80 | 15 | 39 | 14 | 42 |
+| last60d | 2026-10-18 | 33 | 154 | 27 | 82 | 23 | 82 |
+| 90d | 2026-09-18 | 45 | 261 | 27 | 117 | 31 | 132 |
+| last180d | 2026-06-20 | 80 | 455 | 29 | 284 | 36 | 254 |
+| 360d | 2025-12-22 | 100 | 888 | 31 | 629 | 41 | 494 |
+| last720d | 2024-12-27 | 100 | 1545 | 32 | 1579 | 49 | 1001 |
 
 ## Release assets
 
@@ -86,6 +86,15 @@ Lowest-scoring checks:
 | [sha256sum-arm.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/sha256sum-arm.txt) | 359 B | `other` |
 | [sha256sum-arm64.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/sha256sum-arm64.txt) | 365 B | `other` |
 
+## Distribution status
+
+Reported by **81** distros on [repology.org](https://repology.org/project/k3s). **1** are ✅ on the latest upstream release, **40** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.36.7+k3s1` | 🪦 legacy |
+| Alpine edge | `1.36.2.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `k3s` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +104,4 @@ Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:01:45Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T04:38:48Z._
