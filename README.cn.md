@@ -14,11 +14,11 @@ x install k3s
 
 ## 代码洞察
 
-合计: **66,697** 行代码（覆盖前 5 种语言、共 **511** 个文件）。
+合计: **66,709** 行代码（覆盖前 5 种语言、共 **511** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 51,876 | 3,820 | 6,426 | 345 |
+| Go | 51,888 | 3,824 | 6,428 | 345 |
 | Yaml | 9,993 | 126 | 121 | 111 |
 | Sh | 3,069 | 474 | 533 | 28 |
 | Bash | 718 | 47 | 138 | 17 |
@@ -31,7 +31,7 @@ x install k3s
 评分最低的几项:
 
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
-- **Vulnerabilities** (0/10) — 18 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 11 existing vulnerabilities detected
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
@@ -42,58 +42,49 @@ x install k3s
 
 ## 发布
 
-- **最新版本**: `v1.35.12+k3s1` (2026-12-02)
-- **最近提交**: 2026-12-16
+- **最新版本**: `v1.38.0-rc1+k3s1` (2026-12-16)
+- **最近提交**: 2026-12-17
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 34,735 · **Fork**: 2,816 · **开放 issue**: 7,909 · **贡献者**: 336
+- **Star**: 34,740 · **Fork**: 2,817 · **开放 issue**: 7,909 · **贡献者**: 336
 
 ## 累计统计
 
-- **发布数**: 1080 · **已合并 PR**: 5189 · **开放 PR**: 34 · **已关闭 issue**: 7836 · **开放 issue**: 73 · **提交数**: 4450
+- **发布数**: 1081 · **已合并 PR**: 5192 · **开放 PR**: 33 · **已关闭 issue**: 7837 · **开放 issue**: 72 · **提交数**: 4459
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 21 | 80 | 15 | 39 | 14 | 42 |
-| last60d | 2026-10-18 | 33 | 154 | 27 | 82 | 23 | 82 |
-| 90d | 2026-09-18 | 45 | 261 | 27 | 117 | 31 | 132 |
-| last180d | 2026-06-20 | 80 | 455 | 29 | 284 | 36 | 254 |
-| 360d | 2025-12-22 | 100 | 888 | 31 | 629 | 41 | 494 |
-| last720d | 2024-12-27 | 100 | 1545 | 32 | 1579 | 49 | 1001 |
+| 30d | 2026-11-18 | 22 | 82 | 14 | 39 | 13 | 51 |
+| last60d | 2026-10-19 | 34 | 157 | 26 | 83 | 22 | 91 |
+| 90d | 2026-09-19 | 46 | 263 | 26 | 117 | 30 | 141 |
+| last180d | 2026-06-21 | 81 | 458 | 28 | 285 | 35 | 263 |
+| 360d | 2025-12-23 | 100 | 891 | 30 | 630 | 40 | 503 |
+| last720d | 2024-12-28 | 100 | 1548 | 31 | 1580 | 48 | 1010 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [k3s](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/k3s) | 77.9 MiB | `other` |
-| [k3s-airgap-images-amd64.tar](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/k3s-airgap-images-amd64.tar) | 177.3 MiB | `other` |
-| [k3s-airgap-images-amd64.tar.gz](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/k3s-airgap-images-amd64.tar.gz) | 176.2 MiB | `native/linux/x64` |
-| [k3s-airgap-images-amd64.tar.zst](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/k3s-airgap-images-amd64.tar.zst) | 173.8 MiB | `other` |
-| [k3s-airgap-images-arm.tar](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/k3s-airgap-images-arm.tar) | 168.7 MiB | `other` |
-| [k3s-airgap-images-arm.tar.gz](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/k3s-airgap-images-arm.tar.gz) | 167.8 MiB | `native/linux/arm` |
-| [k3s-airgap-images-arm.tar.zst](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/k3s-airgap-images-arm.tar.zst) | 165.5 MiB | `other` |
-| [k3s-airgap-images-arm64.tar](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/k3s-airgap-images-arm64.tar) | 160.0 MiB | `other` |
-| [k3s-airgap-images-arm64.tar.gz](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/k3s-airgap-images-arm64.tar.gz) | 158.8 MiB | `native/linux/arm64` |
-| [k3s-airgap-images-arm64.tar.zst](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/k3s-airgap-images-arm64.tar.zst) | 159.1 MiB | `other` |
-| [k3s-arm64](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/k3s-arm64) | 70.4 MiB | `other` |
-| [k3s-armhf](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/k3s-armhf) | 71.4 MiB | `other` |
-| [k3s-images.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/k3s-images.txt) | 378 B | `other` |
-| [sha256sum-amd64.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/sha256sum-amd64.txt) | 359 B | `other` |
-| [sha256sum-arm.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/sha256sum-arm.txt) | 359 B | `other` |
-| [sha256sum-arm64.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.3+k3s1/sha256sum-arm64.txt) | 365 B | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/k3s) 上共有 **81** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**40** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `1.36.7+k3s1` | 🪦 legacy |
-| Alpine edge | `1.36.2.1` | ⚠️ outdated |
+| [k3s](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/k3s) | 77.7 MiB | `other` |
+| [k3s-airgap-images-amd64.tar](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/k3s-airgap-images-amd64.tar) | 186.4 MiB | `other` |
+| [k3s-airgap-images-amd64.tar.gz](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/k3s-airgap-images-amd64.tar.gz) | 185.3 MiB | `native/linux/x64` |
+| [k3s-airgap-images-amd64.tar.zst](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/k3s-airgap-images-amd64.tar.zst) | 185.6 MiB | `other` |
+| [k3s-airgap-images-arm.tar](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/k3s-airgap-images-arm.tar) | 177.5 MiB | `other` |
+| [k3s-airgap-images-arm.tar.gz](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/k3s-airgap-images-arm.tar.gz) | 176.5 MiB | `native/linux/arm` |
+| [k3s-airgap-images-arm.tar.zst](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/k3s-airgap-images-arm.tar.zst) | 176.5 MiB | `other` |
+| [k3s-airgap-images-arm64.tar](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/k3s-airgap-images-arm64.tar) | 168.4 MiB | `other` |
+| [k3s-airgap-images-arm64.tar.gz](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/k3s-airgap-images-arm64.tar.gz) | 167.2 MiB | `native/linux/arm64` |
+| [k3s-airgap-images-arm64.tar.zst](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/k3s-airgap-images-arm64.tar.zst) | 167.4 MiB | `other` |
+| [k3s-arm64](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/k3s-arm64) | 70.3 MiB | `other` |
+| [k3s-armhf](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/k3s-armhf) | 71.3 MiB | `other` |
+| [k3s-images.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/k3s-images.txt) | 377 B | `other` |
+| [sha256sum-amd64.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/sha256sum-amd64.txt) | 359 B | `other` |
+| [sha256sum-arm.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/sha256sum-arm.txt) | 359 B | `other` |
+| [sha256sum-arm64.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/sha256sum-arm64.txt) | 365 B | `other` |
 
 ## 改进这些数据
 
@@ -104,4 +95,4 @@ k3s 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T04:38:49Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T03:54:40Z._
