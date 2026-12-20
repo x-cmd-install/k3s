@@ -24,6 +24,16 @@ Total: **66,709** lines of code across **511** files in the top 5 languages.
 | Bash | 718 | 47 | 138 | 17 |
 | Hcl | 455 | 4 | 89 | 10 |
 
+## OpenSSF Scorecard
+
+Overall score: **8 / 10**
+
+Lowest-scoring checks:
+
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Vulnerabilities** (0/10) — 11 existing vulnerabilities detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+
 ## Source
 
 - **Upstream**: <https://github.com/k3s-io/k3s>
@@ -38,22 +48,22 @@ Total: **66,709** lines of code across **511** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 34,742 · **Forks**: 2,817 · **Open issues**: 7,911 · **Contributors**: 336
+- **Stars**: 34,750 · **Forks**: 2,816 · **Open issues**: 7,911 · **Contributors**: 336
 
 ## Totals (cumulative)
 
-- **Releases**: 1081 · **Merged PRs**: 5192 · **Open PRs**: 35 · **Closed issues**: 7837 · **Open issues**: 74 · **Commits**: 4459
+- **Releases**: 1081 · **Merged PRs**: 5192 · **Open PRs**: 35 · **Closed issues**: 7838 · **Open issues**: 73 · **Commits**: 4459
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 22 | 73 | 16 | 32 | 14 | 51 |
-| last60d | 2026-10-20 | 34 | 157 | 28 | 55 | 20 | 91 |
-| 90d | 2026-09-20 | 46 | 263 | 28 | 116 | 32 | 141 |
-| last180d | 2026-06-22 | 81 | 458 | 30 | 284 | 37 | 263 |
-| 360d | 2025-12-24 | 100 | 891 | 32 | 630 | 42 | 503 |
-| last720d | 2024-12-29 | 100 | 1547 | 33 | 1579 | 50 | 1010 |
+| 30d | 2026-11-20 | 22 | 71 | 15 | 33 | 11 | 51 |
+| last60d | 2026-10-21 | 34 | 152 | 28 | 56 | 19 | 91 |
+| 90d | 2026-09-21 | 46 | 262 | 28 | 117 | 30 | 141 |
+| last180d | 2026-06-23 | 81 | 457 | 30 | 279 | 36 | 263 |
+| 360d | 2025-12-25 | 100 | 891 | 32 | 630 | 41 | 503 |
+| last720d | 2024-12-30 | 100 | 1547 | 33 | 1579 | 49 | 1010 |
 
 ## Release assets
 
@@ -85,4 +95,4 @@ Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T03:50:17Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T03:41:20Z._

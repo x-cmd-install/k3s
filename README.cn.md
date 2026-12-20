@@ -24,6 +24,16 @@ x install k3s
 | Bash | 718 | 47 | 138 | 17 |
 | Hcl | 455 | 4 | 89 | 10 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **8 / 10**
+
+评分最低的几项:
+
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Vulnerabilities** (0/10) — 11 existing vulnerabilities detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/k3s-io/k3s>
@@ -38,22 +48,22 @@ x install k3s
 
 ## 流行度
 
-- **Star**: 34,742 · **Fork**: 2,817 · **开放 issue**: 7,911 · **贡献者**: 336
+- **Star**: 34,750 · **Fork**: 2,816 · **开放 issue**: 7,911 · **贡献者**: 336
 
 ## 累计统计
 
-- **发布数**: 1081 · **已合并 PR**: 5192 · **开放 PR**: 35 · **已关闭 issue**: 7837 · **开放 issue**: 74 · **提交数**: 4459
+- **发布数**: 1081 · **已合并 PR**: 5192 · **开放 PR**: 35 · **已关闭 issue**: 7838 · **开放 issue**: 73 · **提交数**: 4459
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 22 | 73 | 16 | 32 | 14 | 51 |
-| last60d | 2026-10-20 | 34 | 157 | 28 | 55 | 20 | 91 |
-| 90d | 2026-09-20 | 46 | 263 | 28 | 116 | 32 | 141 |
-| last180d | 2026-06-22 | 81 | 458 | 30 | 284 | 37 | 263 |
-| 360d | 2025-12-24 | 100 | 891 | 32 | 630 | 42 | 503 |
-| last720d | 2024-12-29 | 100 | 1547 | 33 | 1579 | 50 | 1010 |
+| 30d | 2026-11-20 | 22 | 71 | 15 | 33 | 11 | 51 |
+| last60d | 2026-10-21 | 34 | 152 | 28 | 56 | 19 | 91 |
+| 90d | 2026-09-21 | 46 | 262 | 28 | 117 | 30 | 141 |
+| last180d | 2026-06-23 | 81 | 457 | 30 | 279 | 36 | 263 |
+| 360d | 2025-12-25 | 100 | 891 | 32 | 630 | 41 | 503 |
+| last720d | 2024-12-30 | 100 | 1547 | 33 | 1579 | 49 | 1010 |
 
 ## Release 资产
 
@@ -85,4 +95,4 @@ k3s 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T03:50:18Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T03:41:22Z._
