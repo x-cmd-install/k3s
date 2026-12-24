@@ -14,11 +14,11 @@ x install k3s
 
 ## 代码洞察
 
-合计: **67,343** 行代码（覆盖前 5 种语言、共 **517** 个文件）。
+合计: **67,347** 行代码（覆盖前 5 种语言、共 **517** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 52,505 | 3,874 | 6,489 | 351 |
+| Go | 52,509 | 3,875 | 6,489 | 351 |
 | Yaml | 9,992 | 126 | 121 | 111 |
 | Sh | 3,087 | 475 | 534 | 28 |
 | Bash | 718 | 47 | 138 | 17 |
@@ -31,8 +31,8 @@ x install k3s
 评分最低的几项:
 
 - **Vulnerabilities** (0/10) — 12 existing vulnerabilities detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install k3s
 ## 发布
 
 - **最新版本**: `v1.38.0-rc3+k3s1` (2026-12-16)
-- **最近提交**: 2026-12-22
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 34,794 · **Fork**: 2,840 · **开放 issue**: 7,921 · **贡献者**: 341
+- **Star**: 34,796 · **Fork**: 2,840 · **开放 issue**: 7,922 · **贡献者**: 341
 
 ## 累计统计
 
-- **发布数**: 1083 · **已合并 PR**: 5210 · **开放 PR**: 36 · **已关闭 issue**: 7842 · **开放 issue**: 79 · **提交数**: 4476
+- **发布数**: 1083 · **已合并 PR**: 5212 · **开放 PR**: 34 · **已关闭 issue**: 7843 · **开放 issue**: 79 · **提交数**: 4477
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 24 | 75 | 18 | 34 | 17 | 57 |
-| last60d | 2026-10-24 | 36 | 156 | 26 | 58 | 25 | 102 |
-| 90d | 2026-09-24 | 48 | 255 | 29 | 120 | 37 | 147 |
-| last180d | 2026-06-26 | 72 | 468 | 31 | 278 | 43 | 265 |
-| 360d | 2025-12-28 | 100 | 907 | 33 | 629 | 47 | 519 |
-| last720d | 2025-01-02 | 100 | 1565 | 34 | 1581 | 55 | 1027 |
+| 30d | 2026-11-24 | 24 | 74 | 16 | 35 | 17 | 58 |
+| last60d | 2026-10-25 | 36 | 157 | 24 | 58 | 25 | 103 |
+| 90d | 2026-09-25 | 40 | 257 | 27 | 119 | 37 | 148 |
+| last180d | 2026-06-27 | 72 | 469 | 29 | 279 | 43 | 266 |
+| 360d | 2025-12-29 | 100 | 900 | 31 | 630 | 47 | 520 |
+| last720d | 2025-01-03 | 100 | 1566 | 32 | 1582 | 55 | 1028 |
 
 ## Release 资产
 
@@ -86,15 +86,6 @@ x install k3s
 | [sha256sum-arm.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/sha256sum-arm.txt) | 359 B | `other` |
 | [sha256sum-arm64.txt](https://github.com/k3s-io/k3s/releases/download/v1.37.4+k3s1/sha256sum-arm64.txt) | 365 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/k3s) 上共有 **81** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**40** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `1.36.7+k3s1` | 🪦 legacy |
-| Alpine edge | `1.36.2.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 k3s 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `k3s` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -104,4 +95,4 @@ k3s 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T04:45:41Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T04:52:37Z._
