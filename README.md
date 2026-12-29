@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,820 · **Forks**: 2,844 · **Open issues**: 7,923 · **Contributors**: 341
+- **Stars**: 34,865 · **Forks**: 2,853 · **Open issues**: 7,927 · **Contributors**: 341
 
 ## Totals (cumulative)
 
-- **Releases**: 1083 · **Merged PRs**: 5212 · **Open PRs**: 36 · **Closed issues**: 7843 · **Open issues**: 80 · **Commits**: 4477
+- **Releases**: 1083 · **Merged PRs**: 5212 · **Open PRs**: 41 · **Closed issues**: 7844 · **Open issues**: 83 · **Commits**: 4477
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 21 | 67 | 18 | 33 | 17 | 58 |
-| last60d | 2026-10-28 | 36 | 141 | 25 | 55 | 25 | 103 |
-| 90d | 2026-09-28 | 40 | 255 | 29 | 118 | 38 | 148 |
-| last180d | 2026-06-30 | 72 | 464 | 31 | 259 | 44 | 266 |
-| 360d | 2026-01-01 | 100 | 895 | 33 | 624 | 48 | 520 |
-| last720d | 2025-01-06 | 100 | 1565 | 34 | 1577 | 56 | 1027 |
+| 30d | 2026-11-29 | 21 | 66 | 23 | 32 | 20 | 53 |
+| last60d | 2026-10-30 | 32 | 130 | 28 | 55 | 29 | 88 |
+| 90d | 2026-09-30 | 40 | 250 | 34 | 113 | 41 | 140 |
+| last180d | 2026-07-02 | 72 | 463 | 36 | 254 | 47 | 262 |
+| 360d | 2026-01-03 | 100 | 895 | 38 | 625 | 51 | 508 |
+| last720d | 2025-01-08 | 100 | 1563 | 39 | 1575 | 59 | 1022 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T04:16:46Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T05:53:54Z._
