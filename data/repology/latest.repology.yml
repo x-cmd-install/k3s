@@ -1,4 +1,52 @@
-- repo: aur
+- repo: vaur
+  srcname: k3s-git
+  binname: k3s-git
+  visiblename: k3s-git
+  version: 1.35.0
+  origversion: 1.35.0+k3s1+r144+g2f54f97ab4d-1
+  status: rolling
+  summary: Lightweight Kubernetes
+  maintainers:
+    - intelfx@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: k3s-1.28-bin
+  binname: k3s-1.28-bin
+  visiblename: k3s-1.28-bin
+  version: 1.28.15
+  origversion: 1.28.15+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: k3s-1.29-bin
+  binname: k3s-1.29-bin
+  visiblename: k3s-1.29-bin
+  version: 1.29.15
+  origversion: 1.29.15+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: k3s-1.30-bin
+  binname: k3s-1.30-bin
+  visiblename: k3s-1.30-bin
+  version: 1.30.14
+  origversion: 1.30.14+k3s2-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: vaur
   srcname: k3s-1.31-bin
   binname: k3s-1.31-bin
   visiblename: k3s-1.31-bin
@@ -10,12 +58,48 @@
     - amiga23@aur
   licenses:
     - Apache
+- repo: vaur
+  srcname: k3s-1.32-bin
+  binname: k3s-1.32-bin
+  visiblename: k3s-1.32-bin
+  version: 1.32.12
+  origversion: 1.32.12+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: k3s-1.33-bin
+  binname: k3s-1.33-bin
+  visiblename: k3s-1.33-bin
+  version: 1.33.11
+  origversion: 1.33.11+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
 - repo: aur
-  srcname: k3s-1.30-bin
-  binname: k3s-1.30-bin
-  visiblename: k3s-1.30-bin
-  version: 1.30.14
-  origversion: 1.30.14+k3s2-1
+  srcname: k3s-1.21-bin
+  binname: k3s-1.21-bin
+  visiblename: k3s-1.21-bin
+  version: 1.21.14
+  origversion: 1.21.14+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: k3s-1.34-bin
+  binname: k3s-1.34-bin
+  visiblename: k3s-1.34-bin
+  version: 1.34.11
+  origversion: 1.34.11+k3s1-1
   status: legacy
   summary: Lightweight Kubernetes
   maintainers:
@@ -152,18 +236,6 @@
     - oleg.titov@gmail.com
   licenses:
     - Apache-2.0
-- repo: aur
-  srcname: k3s-1.19-bin
-  binname: k3s-1.19-bin
-  visiblename: k3s-1.19-bin
-  version: 1.19.16
-  origversion: 1.19.16+k3s1-1
-  status: legacy
-  summary: Lightweight Kubernetes
-  maintainers:
-    - amiga23@aur
-  licenses:
-    - Apache
 - repo: alpine_3_21
   subrepo: community
   srcname: k3s
@@ -450,11 +522,11 @@
   licenses:
     - Apache-2.0
 - repo: aur
-  srcname: k3s-1.20-bin
-  binname: k3s-1.20-bin
-  visiblename: k3s-1.20-bin
-  version: 1.20.15
-  origversion: 1.20.15+k3s1-1
+  srcname: k3s-1.19-bin
+  binname: k3s-1.19-bin
+  visiblename: k3s-1.19-bin
+  version: 1.19.16
+  origversion: 1.19.16+k3s1-1
   status: legacy
   summary: Lightweight Kubernetes
   maintainers:
@@ -462,11 +534,11 @@
   licenses:
     - Apache
 - repo: aur
-  srcname: k3s-1.21-bin
-  binname: k3s-1.21-bin
-  visiblename: k3s-1.21-bin
-  version: 1.21.14
-  origversion: 1.21.14+k3s1-1
+  srcname: k3s-1.20-bin
+  binname: k3s-1.20-bin
+  visiblename: k3s-1.20-bin
+  version: 1.20.15
+  origversion: 1.20.15+k3s1-1
   status: legacy
   summary: Lightweight Kubernetes
   maintainers:
@@ -570,6 +642,30 @@
   licenses:
     - Apache
 - repo: aur
+  srcname: k3s-1.30-bin
+  binname: k3s-1.30-bin
+  visiblename: k3s-1.30-bin
+  version: 1.30.14
+  origversion: 1.30.14+k3s2-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: aur
+  srcname: k3s-1.31-bin
+  binname: k3s-1.31-bin
+  visiblename: k3s-1.31-bin
+  version: 1.31.14
+  origversion: 1.31.14+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: aur
   srcname: k3s-1.32-bin
   binname: k3s-1.32-bin
   visiblename: k3s-1.32-bin
@@ -611,7 +707,7 @@
   visiblename: k3s-bin
   version: 1.37.4
   origversion: 1.37.4+k3s1-1
-  status: newest
+  status: outdated
   summary: Lightweight Kubernetes
   maintainers:
     - fieldofclay@aur
@@ -803,6 +899,18 @@
     - robert.rose@mailbox.org
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: k3s-bin
+  binname: k3s-bin
+  visiblename: k3s-bin
+  version: 1.37.4
+  origversion: 1.37.4+k3s1-1
+  status: outdated
+  summary: Lightweight Kubernetes
+  maintainers:
+    - fieldofclay@aur
+  licenses:
+    - Apache
 - repo: nix_stable_25_11
   srcname: k3s
   visiblename: k3s
@@ -948,7 +1056,7 @@
 - repo: nix_stable_26_11
   srcname: k3s
   visiblename: k3s
-  version: 1.36.7+k3s1
+  version: 1.36.8+k3s1
   origversion: null
   status: legacy
   summary: Lightweight Kubernetes distribution
@@ -966,7 +1074,7 @@
 - repo: nix_stable_26_11
   srcname: k3s_1_36
   visiblename: k3s
-  version: 1.36.7+k3s1
+  version: 1.36.8+k3s1
   origversion: null
   status: legacy
   summary: Lightweight Kubernetes distribution
@@ -992,7 +1100,7 @@
 - repo: nix_stable_26_11
   srcname: k3s_1_35
   visiblename: k3s
-  version: 1.35.11+k3s1
+  version: 1.35.12+k3s1
   origversion: null
   status: legacy
   summary: Lightweight Kubernetes distribution
@@ -1010,9 +1118,9 @@
 - repo: nix_stable_26_11
   srcname: k3s_1_37
   visiblename: k3s
-  version: 1.37.3+k3s1
+  version: 1.37.4+k3s1
   origversion: null
-  status: outdated
+  status: newest
   summary: Lightweight Kubernetes distribution
   maintainers:
     - joerg@thalheim.io
@@ -1028,7 +1136,7 @@
 - repo: nix_unstable
   srcname: k3s
   visiblename: k3s
-  version: 1.36.7+k3s1
+  version: 1.36.8+k3s1
   origversion: null
   status: legacy
   summary: Lightweight Kubernetes distribution
@@ -1046,7 +1154,7 @@
 - repo: nix_unstable
   srcname: k3s_1_36
   visiblename: k3s
-  version: 1.36.7+k3s1
+  version: 1.36.8+k3s1
   origversion: null
   status: legacy
   summary: Lightweight Kubernetes distribution
@@ -1064,7 +1172,7 @@
 - repo: nix_unstable
   srcname: k3s_1_35
   visiblename: k3s
-  version: 1.35.11+k3s1
+  version: 1.35.12+k3s1
   origversion: null
   status: legacy
   summary: Lightweight Kubernetes distribution
@@ -1082,9 +1190,9 @@
 - repo: nix_unstable
   srcname: k3s_1_37
   visiblename: k3s
-  version: 1.37.3+k3s1
+  version: 1.37.4+k3s1
   origversion: null
-  status: outdated
+  status: newest
   summary: Lightweight Kubernetes distribution
   maintainers:
     - joerg@thalheim.io
@@ -1107,3 +1215,123 @@
     - pouria.rz@outlook.com
   categories:
     - system
+- repo: vaur
+  srcname: k3s
+  binname: k3s
+  visiblename: k3s
+  version: 1.35.2
+  origversion: 1.35.2+k3s1-1
+  status: outdated
+  summary: Lightweight Kubernetes
+  maintainers:
+    - intelfx@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: k3s-1.19-bin
+  binname: k3s-1.19-bin
+  visiblename: k3s-1.19-bin
+  version: 1.19.16
+  origversion: 1.19.16+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: k3s-1.20-bin
+  binname: k3s-1.20-bin
+  visiblename: k3s-1.20-bin
+  version: 1.20.15
+  origversion: 1.20.15+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: k3s-1.21-bin
+  binname: k3s-1.21-bin
+  visiblename: k3s-1.21-bin
+  version: 1.21.14
+  origversion: 1.21.14+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: k3s-1.22-bin
+  binname: k3s-1.22-bin
+  visiblename: k3s-1.22-bin
+  version: 1.22.17
+  origversion: 1.22.17+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: k3s-1.23-bin
+  binname: k3s-1.23-bin
+  visiblename: k3s-1.23-bin
+  version: 1.23.17
+  origversion: 1.23.17+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: k3s-1.24-bin
+  binname: k3s-1.24-bin
+  visiblename: k3s-1.24-bin
+  version: 1.24.17
+  origversion: 1.24.17+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: k3s-1.25-bin
+  binname: k3s-1.25-bin
+  visiblename: k3s-1.25-bin
+  version: 1.25.16
+  origversion: 1.25.16+k3s3-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: k3s-1.26-bin
+  binname: k3s-1.26-bin
+  visiblename: k3s-1.26-bin
+  version: 1.26.15
+  origversion: 1.26.15+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: k3s-1.27-bin
+  binname: k3s-1.27-bin
+  visiblename: k3s-1.27-bin
+  version: 1.27.16
+  origversion: 1.27.16+k3s1-1
+  status: legacy
+  summary: Lightweight Kubernetes
+  maintainers:
+    - amiga23@aur
+  licenses:
+    - Apache
