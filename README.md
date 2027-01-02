@@ -30,7 +30,7 @@ Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
-- **Vulnerabilities** (0/10) — 12 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 13 existing vulnerabilities detected
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,873 · **Forks**: 2,853 · **Open issues**: 7,928 · **Contributors**: 340
+- **Stars**: 34,875 · **Forks**: 2,853 · **Open issues**: 7,928 · **Contributors**: 340
 
 ## Totals (cumulative)
 
-- **Releases**: 1083 · **Merged PRs**: 5212 · **Open PRs**: 47 · **Closed issues**: 7844 · **Open issues**: 84 · **Commits**: 4477
+- **Releases**: 1083 · **Merged PRs**: 5212 · **Open PRs**: 48 · **Closed issues**: 7844 · **Open issues**: 84 · **Commits**: 4477
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 21 | 57 | 29 | 29 | 21 | 53 |
-| last60d | 2026-11-02 | 28 | 130 | 33 | 54 | 30 | 88 |
-| 90d | 2026-10-03 | 36 | 244 | 40 | 112 | 42 | 140 |
-| last180d | 2026-07-05 | 72 | 464 | 42 | 253 | 48 | 262 |
-| 360d | 2026-01-06 | 100 | 884 | 44 | 624 | 52 | 508 |
-| last720d | 2025-01-11 | 100 | 1550 | 45 | 1551 | 60 | 1005 |
+| 30d | 2026-12-03 | 15 | 55 | 30 | 29 | 21 | 53 |
+| last60d | 2026-11-03 | 28 | 130 | 34 | 53 | 30 | 88 |
+| 90d | 2026-10-04 | 36 | 244 | 41 | 111 | 42 | 140 |
+| last180d | 2026-07-06 | 72 | 455 | 43 | 252 | 48 | 262 |
+| 360d | 2026-01-07 | 100 | 875 | 45 | 623 | 52 | 508 |
+| last720d | 2025-01-12 | 100 | 1550 | 46 | 1550 | 60 | 1004 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for k3s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T05:23:09Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T04:49:46Z._

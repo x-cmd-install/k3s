@@ -30,7 +30,7 @@ x install k3s
 
 评分最低的几项:
 
-- **Vulnerabilities** (0/10) — 12 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 13 existing vulnerabilities detected
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 - **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
@@ -48,22 +48,22 @@ x install k3s
 
 ## 流行度
 
-- **Star**: 34,873 · **Fork**: 2,853 · **开放 issue**: 7,928 · **贡献者**: 340
+- **Star**: 34,875 · **Fork**: 2,853 · **开放 issue**: 7,928 · **贡献者**: 340
 
 ## 累计统计
 
-- **发布数**: 1083 · **已合并 PR**: 5212 · **开放 PR**: 47 · **已关闭 issue**: 7844 · **开放 issue**: 84 · **提交数**: 4477
+- **发布数**: 1083 · **已合并 PR**: 5212 · **开放 PR**: 48 · **已关闭 issue**: 7844 · **开放 issue**: 84 · **提交数**: 4477
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 21 | 57 | 29 | 29 | 21 | 53 |
-| last60d | 2026-11-02 | 28 | 130 | 33 | 54 | 30 | 88 |
-| 90d | 2026-10-03 | 36 | 244 | 40 | 112 | 42 | 140 |
-| last180d | 2026-07-05 | 72 | 464 | 42 | 253 | 48 | 262 |
-| 360d | 2026-01-06 | 100 | 884 | 44 | 624 | 52 | 508 |
-| last720d | 2025-01-11 | 100 | 1550 | 45 | 1551 | 60 | 1005 |
+| 30d | 2026-12-03 | 15 | 55 | 30 | 29 | 21 | 53 |
+| last60d | 2026-11-03 | 28 | 130 | 34 | 53 | 30 | 88 |
+| 90d | 2026-10-04 | 36 | 244 | 41 | 111 | 42 | 140 |
+| last180d | 2026-07-06 | 72 | 455 | 43 | 252 | 48 | 262 |
+| 360d | 2026-01-07 | 100 | 875 | 45 | 623 | 52 | 508 |
+| last720d | 2025-01-12 | 100 | 1550 | 46 | 1550 | 60 | 1004 |
 
 ## Release 资产
 
@@ -95,4 +95,4 @@ k3s 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T05:23:12Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T04:49:47Z._
